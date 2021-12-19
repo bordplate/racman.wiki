@@ -5,6 +5,7 @@
 * Game libraries
   * Ratchet & Clank 
   * Ratchet & Clank: Up Your Arsenal
+* Making a game library
 
 # Game patches and mods
 * Quickstart: Simple game patches
