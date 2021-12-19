@@ -55,3 +55,29 @@ if difference > 0 then
     ratchet.bolts = current_bolts
 end
 ```
+
+## Finishing
+That's it for this simple project. In the end all of your code should look like this. 
+```lua
+-- Function that runs once when the automation is loaded.
+function OnLoad()
+    current_bolts = ratchet.bolts
+end
+
+-- OnTick runs ever 16ms, so that should be about 60 times per second
+-- The `ticks` argument is the current tick, it counts up by 1 for every tick.
+function OnTick(ticks)
+    local difference = ratchet.bolts - current_bolts
+
+    if difference > 0 then
+        current_bolts += difference * 2
+        ratchet.bolts = current_bolts
+    end
+end
+
+-- This function runs as the mod is being unloaded, either through an execution error or the user unloading the mod manually
+function OnUnload()
+
+end
+```
+`OnUnload` can stay empty because there's nothing we need to reset or unload when the automation is unloaded. 
