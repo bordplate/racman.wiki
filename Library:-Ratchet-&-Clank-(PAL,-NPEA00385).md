@@ -1,6 +1,6 @@
 Lua library for the PAL version of Ratchet & Clank for PS3. It will not work with the NTSC version of the game.  
 
-The objects documented underneath are globally available for Lua automations running against the game. To read and set properties of the objects you work with them like this example:
+The objects documented underneath are globally available for Lua automations running against the game. To read and set properties or call functions of the objects you work with them like this example:
 ```lua
 ratchet.bolts = 1000 -- Set bolt count to 1000
 
@@ -8,6 +8,8 @@ if game.planet == 3 then -- If planet is Kerwan
     game:loadPlanet(4)  -- Load Eudora
 end
 ```
+
+Note the : (colon) when calling functions. 
 
 ## `ratchet`
 Globally available object to manipulate the player object. With this you can set the bolt count and player position and stuff like that. 
