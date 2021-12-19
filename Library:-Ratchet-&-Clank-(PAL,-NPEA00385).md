@@ -9,7 +9,7 @@ if game.planet == 3 then -- If planet is Kerwan
 end
 ```
 
-Note the : (colon) when calling functions. 
+Note the : (colon), instead of , (comma) when calling functions. 
 
 ## `ratchet`
 Globally available object to manipulate the player object. With this you can set the bolt count and player position and stuff like that. 
