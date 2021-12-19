@@ -1,6 +1,6 @@
 # Lua automation
 * [Lua automations and limitations](Lua-automations-and-limitations)
-* Quickstart: Making your first automation
+* [Quickstart: Making your first automation](Quickstart:-Making-your-first-automation)
 * Writing and reading from memory
 * Game libraries
   * Ratchet & Clank 
