@@ -2,7 +2,7 @@
 * [Lua automations and limitations](Lua-automations-and-limitations)
 * [Quickstart: Making your first automation](Quickstart%3A-Making-your-first-automation)
 * [Reading and writing memory](Reading-and-writing-memory)
-* Game libraries
+* [Lua libraries](Lua-libraries)
   * Ratchet & Clank 
   * Ratchet & Clank: Up Your Arsenal
 * Making a game library
