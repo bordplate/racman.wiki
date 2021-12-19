@@ -2,9 +2,10 @@ Lua library for the PAL version of Ratchet & Clank for PS3. It will not work wit
 
 The objects documented underneath are globally available for Lua automations running against the game. To read and set properties of the objects you work with them like this example:
 ```lua
-ratchet.bolts = 1000
-if game.planet == 3 then
-    game:loadPlanet(4)
+ratchet.bolts = 1000 -- Set bolt count to 1000
+
+if game.planet == 3 then -- If planet is Kerwan
+    game:loadPlanet(4)  -- Load Eudora
 end
 ```
 
